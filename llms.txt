@@ -14,6 +14,7 @@ Key facts:
 - [About Us](https://shmk-group.netlify.app/about.html): History, mission, vision, values and growth goals
 - [Our Businesses](https://shmk-group.netlify.app/businesses.html): Services, objectives and future plans of all six divisions
 - [Leadership](https://shmk-group.netlify.app/leadership.html): Founder & CEO profile and message
+- [Our Team](https://shmk-group.netlify.app/team.html): Proposed 4-level corporate organization chart across all six divisions
 - [Contact](https://shmk-group.netlify.app/contact.html): Business, partnership and career enquiries
 
 ## Business divisions

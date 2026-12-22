@@ -4443,3 +4443,528 @@ h3,
   color: var(--white);
   transform: translateY(-2px);
 }
+
+/* ==========================================================================
+   Our Team — Corporate Organizational Chart (Connected Hierarchy Tree)
+   ========================================================================== */
+.org-notice-banner {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  background: var(--ivory-soft);
+  border: 1px solid rgba(196, 181, 253, 0.72);
+  border-left: 4px solid var(--purple-btn);
+  border-radius: 12px;
+  padding: 1rem 1.35rem;
+  margin-bottom: clamp(2.25rem, 4vw, 3.5rem);
+  font-size: 0.92rem;
+  color: var(--ink-secondary);
+}
+
+.org-notice-banner strong {
+  color: var(--navy-primary);
+}
+
+.org-tree-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+/* Vertical stem connectors */
+.org-stem {
+  width: 2px;
+  height: 40px;
+  background: linear-gradient(180deg, var(--purple-btn), rgba(196, 181, 253, 0.95));
+  position: relative;
+}
+
+.org-stem::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--purple-btn);
+}
+
+/* Level Badge */
+.org-level-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--purple-btn);
+  background: var(--ivory-soft);
+  border: 1px solid rgba(196, 181, 253, 0.75);
+  padding: 0.34rem 0.9rem;
+  border-radius: 999px;
+  margin-bottom: 1rem;
+}
+
+/* Level 1: Root / Founder & CEO Card */
+.org-root-card {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  width: 100%;
+  max-width: 680px;
+  background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy-primary) 65%, #3C2C6E 100%);
+  border: 2px solid var(--gold);
+  border-radius: 20px;
+  padding: 1.85rem 2.1rem;
+  color: var(--white);
+  box-shadow: 0 28px 60px -24px rgba(41, 32, 68, 0.42);
+  position: relative;
+}
+
+.org-root-avatar {
+  width: 112px;
+  height: 112px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 2px solid var(--gold);
+  flex-shrink: 0;
+  background: var(--navy-deep);
+}
+
+.org-root-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+.org-root-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.org-root-badge {
+  display: inline-block;
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 0.24rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(109, 74, 255, 0.35);
+  border: 1px solid rgba(221, 214, 254, 0.5);
+  color: var(--gold-light);
+  margin-bottom: 0.55rem;
+}
+
+.org-root-body h2 {
+  color: var(--white);
+  font-size: clamp(1.55rem, 2.5vw, 2.05rem);
+  line-height: 1.15;
+}
+
+.org-root-role {
+  color: var(--gold-light);
+  font-size: 0.92rem;
+  font-weight: 600;
+  margin-top: 0.3rem;
+}
+
+.org-root-meta {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.76);
+  margin-top: 0.45rem;
+}
+
+.org-root-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1rem;
+}
+
+.org-mini-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.38rem 0.85rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: 999px;
+  background: var(--purple-btn);
+  color: var(--white);
+  border: 1px solid var(--purple-btn);
+}
+
+.org-mini-link:hover {
+  background: var(--purple-btn-hover);
+}
+
+.org-mini-link.ghost {
+  background: transparent;
+  border-color: rgba(221, 214, 254, 0.42);
+  color: var(--gold-light);
+}
+
+.org-mini-link.ghost:hover {
+  border-color: var(--white);
+  color: var(--white);
+}
+
+/* Horizontal Branch Container (Level 2 — C-Suite) */
+.org-branch-box {
+  position: relative;
+  width: 100%;
+  background: var(--white);
+  border: 1.5px solid rgba(196, 181, 253, 0.85);
+  border-radius: 22px;
+  padding: 2rem 1.75rem 2.1rem;
+  box-shadow: var(--shadow-subtle);
+}
+
+.org-branch-head {
+  text-align: center;
+  margin-bottom: 1.75rem;
+}
+
+.org-branch-head h3 {
+  font-size: clamp(1.4rem, 2vw, 1.85rem);
+  color: var(--navy-primary);
+}
+
+.org-branch-head p {
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+  margin-top: 0.25rem;
+}
+
+.org-exec-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.15rem;
+  position: relative;
+  padding-top: 1.4rem;
+}
+
+/* Top horizontal connector bar uniting the 4 executive cards */
+.org-exec-grid::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 12.5%;
+  right: 12.5%;
+  height: 2px;
+  background: rgba(109, 74, 255, 0.45);
+}
+
+.org-exec-card {
+  position: relative;
+  background: var(--ivory-soft);
+  border: 1px solid rgba(196, 181, 253, 0.75);
+  border-top: 3px solid var(--purple-btn);
+  border-radius: 14px;
+  padding: 1.25rem 1.1rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
+}
+
+.org-exec-card::before {
+  content: "";
+  position: absolute;
+  top: -1.45rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 1.4rem;
+  background: rgba(109, 74, 255, 0.45);
+}
+
+.org-exec-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 32px -18px rgba(109, 74, 255, 0.35);
+}
+
+.org-exec-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--navy-primary), var(--purple-btn));
+  color: var(--white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  margin-bottom: 0.35rem;
+  border: 2px solid var(--white);
+  box-shadow: 0 8px 20px -10px rgba(41, 32, 68, 0.4);
+}
+
+.org-exec-card h4 {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  color: var(--navy-primary);
+  line-height: 1.15;
+}
+
+.org-exec-card .role-sub {
+  font-size: 0.78rem;
+  color: var(--ink-secondary);
+  line-height: 1.35;
+}
+
+.org-status-tag {
+  margin-top: 0.4rem;
+  display: inline-block;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.22rem 0.62rem;
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--purple-btn);
+  border: 1px dashed rgba(109, 74, 255, 0.55);
+}
+
+/* Level 3: Business Division Trees (Salford-inspired connected vertical branches) */
+.org-divisions-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.75rem;
+}
+
+.org-div-tree {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.org-div-head-node {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  background: linear-gradient(135deg, var(--purple-btn) 0%, #4E2FD4 100%);
+  color: var(--white);
+  border-radius: 14px;
+  padding: 1rem 1.15rem;
+  box-shadow: 0 14px 30px -16px rgba(109, 74, 255, 0.58);
+}
+
+.org-div-head-num {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.org-div-head-node h4 {
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  line-height: 1.15;
+}
+
+.org-div-head-node span {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.84);
+  margin-top: 0.2rem;
+}
+
+/* Vertical spine & child role leaves */
+.org-sub-list {
+  position: relative;
+  margin-left: 1.55rem;
+  padding-left: 1.55rem;
+  padding-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.72rem;
+  border-left: 2px solid rgba(109, 74, 255, 0.38);
+}
+
+.org-sub-node {
+  position: relative;
+  background: var(--navy-primary);
+  color: var(--white);
+  border-radius: 10px;
+  padding: 0.78rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  transition: transform 0.22s ease, background-color 0.22s ease;
+}
+
+.org-sub-node::before {
+  content: "";
+  position: absolute;
+  left: -1.55rem;
+  top: 50%;
+  width: 1.55rem;
+  height: 2px;
+  background: rgba(109, 74, 255, 0.38);
+}
+
+.org-sub-node:hover {
+  transform: translateX(4px);
+  background: #3B2B68;
+}
+
+.org-sub-node strong {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--white);
+  line-height: 1.3;
+}
+
+.org-sub-node small {
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+  white-space: nowrap;
+}
+
+/* Level 4: Shared Departments & Team Members */
+.org-dept-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.org-dept-chip {
+  padding: 0.56rem 1.2rem;
+  border-radius: 999px;
+  background: var(--ivory-soft);
+  border: 1px solid rgba(196, 181, 253, 0.85);
+  color: var(--navy-primary);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+/* Corporate Positions Glossary Table */
+.roles-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  background: var(--white);
+  box-shadow: var(--shadow-subtle);
+}
+
+.roles-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 560px;
+}
+
+.roles-table th,
+.roles-table td {
+  padding: 1rem 1.35rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border-light);
+  font-size: 0.93rem;
+}
+
+.roles-table thead th {
+  background: var(--navy-primary);
+  color: var(--white);
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+}
+
+.roles-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.roles-table tbody tr:hover {
+  background: var(--ivory-soft);
+}
+
+.roles-table td:first-child {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--purple-btn);
+  width: 160px;
+}
+
+@media (max-width: 1120px) {
+  .org-exec-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-top: 0;
+  }
+  .org-exec-grid::before,
+  .org-exec-card::before {
+    display: none;
+  }
+  .org-divisions-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 780px) {
+  .org-divisions-grid {
+    grid-template-columns: 1fr;
+  }
+  .org-root-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 1.65rem 1.4rem;
+  }
+  .org-root-links {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 560px) {
+  .org-exec-grid {
+    grid-template-columns: 1fr;
+  }
+  .org-branch-box {
+    padding: 1.4rem 1.1rem;
+  }
+  .org-sub-list {
+    margin-left: 1rem;
+    padding-left: 1.1rem;
+  }
+  .org-sub-node::before {
+    left: -1.1rem;
+    width: 1.1rem;
+  }
+  .org-sub-node {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.2rem;
+  }
+}
