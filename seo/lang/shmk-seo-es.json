@@ -1,0 +1,959 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "Corporation"
+      ],
+      "@id": "https://shmkgroup.com/#organization",
+      "name": "SHMK Group",
+      "alternateName": [
+        "SHMK Group of Industries",
+        "SHMK GROUP"
+      ],
+      "url": "https://shmkgroup.com/",
+      "slogan": "Creando oportunidades. Impulsando futuros.",
+      "description": "SHMK Group es un grupo corporativo multinegocio fundado el 27 de noviembre de 2023 por Er. Shubham Kumar Verma, con actividad en tecnología, educación, salud, mercados de productos frescos, eventos y viajes en la India.",
+      "foundingDate": "2023-11-27",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://shmkgroup.com/#logo",
+        "url": "https://shmkgroup.com/assets/logo/shmk-official-logo.jpg",
+        "contentUrl": "https://shmkgroup.com/assets/logo/shmk-official-logo.jpg",
+        "caption": "SHMK Group Official Logo"
+      },
+      "image": "https://shmkgroup.com/assets/images/hero-purple-3d.jpg",
+      "founder": {
+        "@id": "https://shmkgroup.com/#founder"
+      },
+      "email": "shmkgroupofindustries@gmail.com",
+      "telephone": "+91-88815-27976",
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "knowsLanguage": [
+        "en",
+        "hi"
+      ],
+      "keywords": "SHMK Group, SHMK Group of Industries, SHMK Group India, Er. Shubham Kumar Verma, Shubham Kumar Verma founder, multi-business group India, corporate group India, SHMK Tech & Learning, online learning India, skill development India, digital and AI learning, career guidance India, SHMK Technology Solutions, website development company India, WordPress development company, web application development, UI UX design services, AI powered solutions, business automation India, digital transformation India, SHMK Pharma Solutions, healthcare information India, pharmaceutical business partnerships, SHMK Fresh Market, fresh fruits and vegetables distribution, retail and wholesale fresh produce, SHMK Event Management, corporate event management India, wedding and celebration planning, business conference management, SHMK Travel & Holidays, travel and tourism services India, corporate mobility and group tours, business partnership India, Building Opportunities Empowering Futures",
+      "knowsAbout": [
+        "Technology",
+        "Education",
+        "Healthcare Information",
+        "Fresh Produce Distribution",
+        "Event Management",
+        "Travel and Tourism"
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "telephone": "+91-88815-27976",
+          "email": "shmkgroupofindustries@gmail.com",
+          "availableLanguage": [
+            "English",
+            "Hindi"
+          ],
+          "areaServed": "IN"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "business enquiries and partnerships",
+          "email": "shmkgroupofindustries@gmail.com",
+          "availableLanguage": [
+            "English",
+            "Hindi"
+          ]
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "career enquiries",
+          "email": "shmkgroupofindustries@gmail.com",
+          "availableLanguage": [
+            "English",
+            "Hindi"
+          ]
+        }
+      ],
+      "subOrganization": [
+        {
+          "@id": "https://shmkgroup.com/businesses.html#tech-learning"
+        },
+        {
+          "@id": "https://shmkgroup.com/businesses.html#technology-solutions"
+        },
+        {
+          "@id": "https://shmkgroup.com/businesses.html#pharma-solutions"
+        },
+        {
+          "@id": "https://shmkgroup.com/businesses.html#fresh-market"
+        },
+        {
+          "@id": "https://shmkgroup.com/businesses.html#event-management"
+        },
+        {
+          "@id": "https://shmkgroup.com/businesses.html#travel-holidays"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "SHMK Group Business Divisions",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "SHMK Tech & Learning",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Online learning and tutorials"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "General Knowledge and educational content"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Career guidance"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Technical skill development"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Digital and AI learning"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Professional development"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "SHMK Technology Solutions",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Website development"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Web applications"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "WordPress development"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "UI/UX design"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Digital transformation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "AI-powered solutions"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Business automation"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "SHMK Pharma Solutions",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Pharmaceutical solutions"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Healthcare information"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Healthcare awareness"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Pharmaceutical business partnerships"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Healthcare technology"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "SHMK Fresh Market",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Fresh fruits and vegetables"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Daily essentials"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Fresh product distribution"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Supplier partnerships"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Retail and wholesale opportunities"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "SHMK Event Management",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Corporate events"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Business conferences"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Social events"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Wedding and celebration planning"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Event coordination"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Brand promotions and experiences"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "SHMK Travel & Holidays",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Travel services"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Transportation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Tourism and holidays"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Corporate mobility"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Group tours"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://shmkgroup.com/#website",
+      "url": "https://shmkgroup.com/es/",
+      "name": "SHMK Group",
+      "alternateName": "SHMK Group Official Website",
+      "description": "Sitio web corporativo oficial de SHMK Group: tecnología, educación, salud, productos frescos, eventos y viajes.",
+      "inLanguage": "es",
+      "publisher": {
+        "@id": "https://shmkgroup.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://shmkgroup.com/#webpage",
+      "url": "https://shmkgroup.com/es/",
+      "name": "SHMK Group - Official Corporate Website | Empowering Futures",
+      "isPartOf": {
+        "@id": "https://shmkgroup.com/#website"
+      },
+      "about": {
+        "@id": "https://shmkgroup.com/#organization"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://shmkgroup.com/assets/images/hero-purple-3d.jpg"
+      },
+      "inLanguage": "es",
+      "breadcrumb": {
+        "@id": "https://shmkgroup.com/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://shmkgroup.com/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://shmkgroup.com/"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://shmkgroup.com/#founder",
+      "name": "Er. Shubham Kumar Verma",
+      "honorificPrefix": "Er.",
+      "givenName": "Shubham",
+      "familyName": "Verma",
+      "jobTitle": "Fundador y director ejecutivo",
+      "description": "Fundador y CEO de SHMK Group, un grupo multinegocio que reúne tecnología, educación, salud, productos frescos, eventos y viajes.",
+      "url": "https://shmkgroup.com/leadership.html",
+      "image": "https://shmkgroup.com/assets/images/founder-portrait.jpg",
+      "worksFor": {
+        "@id": "https://shmkgroup.com/#organization"
+      },
+      "knowsAbout": [
+        "Technology",
+        "Education",
+        "Business Management",
+        "Web Development",
+        "Corporate Strategy"
+      ],
+      "sameAs": [
+        "https://github.com/ShubhamVerma2004",
+        "https://www.linkedin.com/in/er-shubham-kumar-verma-4772a92a3/",
+        "https://verma123.netlify.app/"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://shmkgroup.com/businesses.html#tech-learning",
+      "name": "SHMK Tech & Learning",
+      "description": "Ecosistema de educación, tecnología y desarrollo de habilidades para estudiantes, jóvenes y profesionales.",
+      "url": "https://shmkgroup.com/businesses.html#tech-learning",
+      "image": "https://shmkgroup.com/assets/images/div-tech-learning.jpg",
+      "parentOrganization": {
+        "@id": "https://shmkgroup.com/#organization"
+      },
+      "founder": {
+        "@id": "https://shmkgroup.com/#founder"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "knowsAbout": [
+        "Online learning and tutorials",
+        "General Knowledge and educational content",
+        "Career guidance",
+        "Technical skill development",
+        "Digital and AI learning",
+        "Professional development"
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Online learning and tutorials",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#tech-learning"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "General Knowledge and educational content",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#tech-learning"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Career guidance",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#tech-learning"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Technical skill development",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#tech-learning"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Digital and AI learning",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#tech-learning"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Professional development",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#tech-learning"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://shmkgroup.com/businesses.html#technology-solutions",
+      "name": "SHMK Technology Solutions",
+      "description": "Sitios web, aplicaciones web, WordPress, UI/UX, soluciones con IA y automatización de negocios.",
+      "url": "https://shmkgroup.com/businesses.html#technology-solutions",
+      "image": "https://shmkgroup.com/assets/images/div-tech-solutions.jpg",
+      "parentOrganization": {
+        "@id": "https://shmkgroup.com/#organization"
+      },
+      "founder": {
+        "@id": "https://shmkgroup.com/#founder"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "knowsAbout": [
+        "Website development",
+        "Web applications",
+        "WordPress development",
+        "UI/UX design",
+        "Digital transformation",
+        "AI-powered solutions",
+        "Business automation"
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Website development",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#technology-solutions"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Web applications",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#technology-solutions"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "WordPress development",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#technology-solutions"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "UI/UX design",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#technology-solutions"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Digital transformation",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#technology-solutions"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "AI-powered solutions",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#technology-solutions"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Business automation",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#technology-solutions"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://shmkgroup.com/businesses.html#pharma-solutions",
+      "name": "SHMK Pharma Solutions",
+      "description": "Información, concienciación y alianzas en salud y farmacia, sujetas a las licencias y aprobaciones aplicables.",
+      "url": "https://shmkgroup.com/businesses.html#pharma-solutions",
+      "image": "https://shmkgroup.com/assets/images/div-pharma.jpg",
+      "parentOrganization": {
+        "@id": "https://shmkgroup.com/#organization"
+      },
+      "founder": {
+        "@id": "https://shmkgroup.com/#founder"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "knowsAbout": [
+        "Pharmaceutical solutions",
+        "Healthcare information",
+        "Healthcare awareness",
+        "Pharmaceutical business partnerships",
+        "Healthcare technology"
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Pharmaceutical solutions",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#pharma-solutions"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Healthcare information",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#pharma-solutions"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Healthcare awareness",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#pharma-solutions"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Pharmaceutical business partnerships",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#pharma-solutions"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Healthcare technology",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#pharma-solutions"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://shmkgroup.com/businesses.html#fresh-market",
+      "name": "SHMK Fresh Market",
+      "description": "Frutas, verduras y productos básicos frescos con distribución confiable y alianzas con proveedores.",
+      "url": "https://shmkgroup.com/businesses.html#fresh-market",
+      "image": "https://shmkgroup.com/assets/images/div-fresh-market.jpg",
+      "parentOrganization": {
+        "@id": "https://shmkgroup.com/#organization"
+      },
+      "founder": {
+        "@id": "https://shmkgroup.com/#founder"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "knowsAbout": [
+        "Fresh fruits and vegetables",
+        "Daily essentials",
+        "Fresh product distribution",
+        "Supplier partnerships",
+        "Retail and wholesale opportunities"
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Fresh fruits and vegetables",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#fresh-market"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Daily essentials",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#fresh-market"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Fresh product distribution",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#fresh-market"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Supplier partnerships",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#fresh-market"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Retail and wholesale opportunities",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#fresh-market"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://shmkgroup.com/businesses.html#event-management",
+      "name": "SHMK Event Management",
+      "description": "Planificación y ejecución profesional de eventos corporativos, conferencias, bodas y celebraciones.",
+      "url": "https://shmkgroup.com/businesses.html#event-management",
+      "image": "https://shmkgroup.com/assets/images/div-events.jpg",
+      "parentOrganization": {
+        "@id": "https://shmkgroup.com/#organization"
+      },
+      "founder": {
+        "@id": "https://shmkgroup.com/#founder"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "knowsAbout": [
+        "Corporate events",
+        "Business conferences",
+        "Social events",
+        "Wedding and celebration planning",
+        "Event coordination",
+        "Brand promotions and experiences"
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Corporate events",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#event-management"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Business conferences",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#event-management"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Social events",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#event-management"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Wedding and celebration planning",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#event-management"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Event coordination",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#event-management"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Brand promotions and experiences",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#event-management"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://shmkgroup.com/businesses.html#travel-holidays",
+      "name": "SHMK Travel & Holidays",
+      "description": "Servicios de viajes, transporte y turismo para traslados interurbanos, movilidad corporativa y tours grupales.",
+      "url": "https://shmkgroup.com/businesses.html#travel-holidays",
+      "image": "https://shmkgroup.com/assets/images/div-travel.jpg",
+      "parentOrganization": {
+        "@id": "https://shmkgroup.com/#organization"
+      },
+      "founder": {
+        "@id": "https://shmkgroup.com/#founder"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "knowsAbout": [
+        "Travel services",
+        "Transportation",
+        "Tourism and holidays",
+        "Corporate mobility",
+        "Group tours"
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Travel services",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#travel-holidays"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Transportation",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#travel-holidays"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Tourism and holidays",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#travel-holidays"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Corporate mobility",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#travel-holidays"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Group tours",
+            "provider": {
+              "@id": "https://shmkgroup.com/businesses.html#travel-holidays"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

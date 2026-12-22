@@ -1,0 +1,101 @@
+name: SHMK Group CI & Netlify Deploy
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-and-deploy:
+    name: Validate Static Site & Deploy
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Check JavaScript syntax
+        run: node --check js/script.js
+
+      - name: Validate JSON-LD and local asset links (case-sensitive)
+        run: |
+          node - <<'EOF'
+          const fs = require('fs');
+          const path = require('path');
+
+          const htmlFiles = fs.readdirSync('.').filter(f => f.endsWith('.html'));
+          let errors = 0;
+
+          for (const file of htmlFiles) {
+            const html = fs.readFileSync(file, 'utf8');
+
+            // 1. Validate JSON-LD blocks
+            const ldRe = /<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi;
+            let match, idx = 0;
+            while ((match = ldRe.exec(html))) {
+              idx++;
+              try {
+                JSON.parse(match[1]);
+                console.log(`OK JSON-LD: ${file} #${idx}`);
+              } catch (e) {
+                console.error(`ERROR JSON-LD: ${file} #${idx} -> ${e.message}`);
+                errors++;
+              }
+            }
+
+            // 2. Verify local href/src paths exist with exact casing
+            const refRe = /(?:href|src)="([^"]+)"/gi;
+            while ((match = refRe.exec(html))) {
+              const raw = match[1];
+              if (/^(https?:|mailto:|tel:|#|data:)/i.test(raw)) continue;
+              const clean = raw.split(/[?#]/)[0];
+              if (!clean) continue;
+              if (!fs.existsSync(clean)) {
+                console.error(`ERROR MISSING ASSET: ${file} -> ${clean}`);
+                errors++;
+              }
+            }
+          }
+
+          // 3. Validate multilingual SEO JSON files if present
+          const langDir = path.join('seo', 'lang');
+          if (fs.existsSync(langDir)) {
+            for (const f of fs.readdirSync(langDir).filter(x => x.endsWith('.json'))) {
+              try {
+                JSON.parse(fs.readFileSync(path.join(langDir, f), 'utf8'));
+                console.log(`OK SEO JSON: ${f}`);
+              } catch (e) {
+                console.error(`ERROR SEO JSON: ${f} -> ${e.message}`);
+                errors++;
+              }
+            }
+          }
+
+          if (errors > 0) {
+            console.error(`Validation failed with ${errors} error(s).`);
+            process.exit(1);
+          }
+          console.log(`All checks passed across ${htmlFiles.length} HTML files.`);
+          EOF
+
+      - name: Deploy to Netlify (when secrets are configured)
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && secrets.NETLIFY_AUTH_TOKEN != '' && secrets.NETLIFY_SITE_ID != ''
+        uses: nwtgck/actions-netlify@v3.0
+        with:
+          publish-dir: '.'
+          production-deploy: true
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          deploy-message: "Deploy from GitHub Actions (${{ github.sha }})"
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
