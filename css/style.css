@@ -4955,3 +4955,324 @@ h3,
     gap: 0.2rem;
   }
 }
+
+/* ==========================================================================
+   Our Impact & Our Journey Pages (Flat Hairline Luxury Design — Zero Shadows)
+   ========================================================================== */
+
+/* Impact Pillars Grid */
+.impact-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.impact-card {
+  background: var(--white);
+  border: 1px solid rgba(196, 181, 253, 0.72);
+  border-top: 3px solid var(--purple-btn);
+  border-radius: 14px;
+  padding: 2.1rem 1.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  transition: border-color 0.25s ease, background-color 0.25s ease, transform 0.25s var(--ease);
+}
+
+.impact-card:hover {
+  border-color: var(--purple-btn);
+  background: #FAF8FF;
+  transform: translateY(-3px);
+}
+
+.impact-card.featured {
+  grid-column: span 2;
+  background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy-primary) 100%);
+  border-color: var(--gold);
+  color: var(--white);
+}
+
+.impact-card.featured:hover {
+  background: linear-gradient(135deg, var(--navy-deep) 0%, #3A2A6A 100%);
+}
+
+.impact-card.featured h3 {
+  color: var(--white);
+}
+
+.impact-card.featured p {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.impact-card-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--ivory-soft);
+  color: var(--purple-btn);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.impact-card.featured .impact-card-icon {
+  background: rgba(109, 74, 255, 0.3);
+  color: var(--gold-light);
+}
+
+.impact-card-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.impact-card-num {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--purple-btn);
+}
+
+.impact-card.featured .impact-card-num {
+  color: var(--gold-light);
+}
+
+.impact-card h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.1vw, 1.9rem);
+  color: var(--navy-primary);
+  line-height: 1.15;
+}
+
+.impact-card p {
+  font-size: 0.94rem;
+  color: var(--ink-secondary);
+  line-height: 1.68;
+}
+
+.impact-bullet-list {
+  margin-top: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid rgba(196, 181, 253, 0.45);
+}
+
+.impact-card.featured .impact-bullet-list {
+  border-top-color: rgba(196, 181, 253, 0.24);
+}
+
+.impact-bullet-list li {
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+}
+
+.impact-card.featured .impact-bullet-list li {
+  color: rgba(255, 255, 255, 0.84);
+}
+
+.impact-bullet-list li::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  background: var(--purple-btn);
+  transform: rotate(45deg);
+  margin-top: 0.52rem;
+  flex-shrink: 0;
+}
+
+.impact-card.featured .impact-bullet-list li::before {
+  background: var(--gold-light);
+}
+
+/* Central Alternating Journey Timeline */
+.journey-timeline {
+  position: relative;
+  max-width: 1120px;
+  margin-inline: auto;
+  padding-block: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+}
+
+.journey-timeline::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  background: linear-gradient(180deg, rgba(196, 181, 253, 0.3), var(--purple-btn), rgba(196, 181, 253, 0.3));
+}
+
+.journey-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.journey-item::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) rotate(45deg);
+  width: 14px;
+  height: 14px;
+  background: var(--purple-btn);
+  border: 3px solid var(--white);
+  outline: 1px solid var(--purple-btn);
+  z-index: 2;
+}
+
+.journey-item.is-future::before {
+  background: var(--white);
+  border: 2px solid var(--purple-btn);
+  outline: none;
+}
+
+.journey-card {
+  background: var(--white);
+  border: 1px solid rgba(196, 181, 253, 0.72);
+  border-top: 3px solid var(--purple-btn);
+  border-radius: 14px;
+  padding: 1.75rem 1.9rem;
+}
+
+.journey-item.is-future .journey-card {
+  background: var(--ivory-soft);
+  border-style: dashed;
+  border-top-style: solid;
+}
+
+.journey-item:nth-child(odd) .journey-card {
+  grid-column: 1;
+}
+
+.journey-item:nth-child(even) .journey-card {
+  grid-column: 2;
+}
+
+.journey-date-pill {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
+  background: var(--ivory-soft);
+  color: var(--purple-btn);
+  border: 1px solid rgba(196, 181, 253, 0.72);
+  margin-bottom: 0.75rem;
+}
+
+.journey-item.is-future .journey-date-pill {
+  background: var(--white);
+}
+
+.journey-card h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.2vw, 1.85rem);
+  color: var(--navy-primary);
+  margin-bottom: 0.55rem;
+}
+
+.journey-card p {
+  font-size: 0.94rem;
+  color: var(--ink-secondary);
+  line-height: 1.68;
+}
+
+/* Compact Expansion Grid */
+.expansion-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.expansion-chip-card {
+  background: var(--white);
+  border: 1px solid rgba(196, 181, 253, 0.65);
+  border-radius: 12px;
+  padding: 1.4rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.expansion-chip-card:hover {
+  border-color: var(--purple-btn);
+  background: #FAF8FF;
+}
+
+.expansion-chip-card span {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--purple-btn);
+}
+
+.expansion-chip-card h3 {
+  font-size: 1.38rem;
+  color: var(--navy-primary);
+}
+
+.expansion-chip-card p {
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+}
+
+@media (max-width: 1080px) {
+  .impact-pillars-grid,
+  .expansion-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .impact-card.featured {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 880px) {
+  .journey-timeline::before {
+    left: 16px;
+    transform: none;
+  }
+  .journey-item {
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding-left: 3rem;
+  }
+  .journey-item::before {
+    left: 16px;
+    top: 2rem;
+    transform: translate(-50%, 0) rotate(45deg);
+  }
+  .journey-item:nth-child(odd) .journey-card,
+  .journey-item:nth-child(even) .journey-card {
+    grid-column: 1;
+  }
+}
+
+@media (max-width: 680px) {
+  .impact-pillars-grid,
+  .expansion-grid {
+    grid-template-columns: 1fr;
+  }
+  .impact-card.featured {
+    grid-column: span 1;
+  }
+  .journey-card {
+    padding: 1.4rem 1.35rem;
+  }
+}

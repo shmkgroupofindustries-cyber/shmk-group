@@ -12,6 +12,8 @@ Key facts:
 ## Main pages
 - [Home](https://shmk-group.netlify.app/): Overview of SHMK Group and its six divisions
 - [About Us](https://shmk-group.netlify.app/about.html): History, mission, vision, values and growth goals
+- [Our Impact](https://shmk-group.netlify.app/impact.html): Social responsibility, education initiatives, innovation, sustainability goals and community development
+- [Our Journey](https://shmk-group.netlify.app/journey.html): Timeline from founding on 27 November 2023 through expansion and 2026-2030 roadmap
 - [Our Businesses](https://shmk-group.netlify.app/businesses.html): Services, objectives and future plans of all six divisions
 - [Leadership](https://shmk-group.netlify.app/leadership.html): Founder & CEO profile and message
 - [Our Team](https://shmk-group.netlify.app/team.html): Proposed 4-level corporate organization chart across all six divisions
