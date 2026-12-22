@@ -10,11 +10,11 @@ Key facts:
 - Pharma and fresh-market operations are proposed divisions and will operate only under applicable licences and regulatory approvals.
 
 ## Main pages
-- [Home](https://shmkgroup.com/): Overview of SHMK Group and its six divisions
-- [About Us](https://shmkgroup.com/about.html): History, mission, vision, values and growth goals
-- [Our Businesses](https://shmkgroup.com/businesses.html): Services, objectives and future plans of all six divisions
-- [Leadership](https://shmkgroup.com/leadership.html): Founder & CEO profile and message
-- [Contact](https://shmkgroup.com/contact.html): Business, partnership and career enquiries
+- [Home](https://shmk-group.netlify.app/): Overview of SHMK Group and its six divisions
+- [About Us](https://shmk-group.netlify.app/about.html): History, mission, vision, values and growth goals
+- [Our Businesses](https://shmk-group.netlify.app/businesses.html): Services, objectives and future plans of all six divisions
+- [Leadership](https://shmk-group.netlify.app/leadership.html): Founder & CEO profile and message
+- [Contact](https://shmk-group.netlify.app/contact.html): Business, partnership and career enquiries
 
 ## Business divisions
 - SHMK Tech & Learning: online learning, tutorials, career guidance, technical, digital and AI skill development
@@ -25,6 +25,6 @@ Key facts:
 - SHMK Travel & Holidays: travel, transportation, tourism, corporate mobility and group tours
 
 ## Legal
-- [Privacy Policy](https://shmkgroup.com/privacy-policy.html)
-- [Terms & Conditions](https://shmkgroup.com/terms.html)
-- [Disclaimer](https://shmkgroup.com/disclaimer.html)
+- [Privacy Policy](https://shmk-group.netlify.app/privacy-policy.html)
+- [Terms & Conditions](https://shmk-group.netlify.app/terms.html)
+- [Disclaimer](https://shmk-group.netlify.app/disclaimer.html)

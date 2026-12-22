@@ -39,4 +39,4 @@ User-agent: Googlebot
 Allow: /
 
 # Update the domain below once your custom domain is live
-Sitemap: https://shmkgroup.com/sitemap.xml
+Sitemap: https://shmk-group.netlify.app/sitemap.xml
