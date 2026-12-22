@@ -4336,3 +4336,110 @@ h3,
     padding-bottom: 1.2rem;
   }
 }
+
+/* ==========================================================================
+   Mobile Footer Accordion Toggles (+ / -) — active at <= 680px
+   ========================================================================== */
+@media (max-width: 680px) {
+  .footer-grid {
+    gap: 0;
+  }
+
+  .footer-brand {
+    padding-bottom: 1.75rem;
+    border-bottom: 1px solid rgba(196, 181, 253, 0.18);
+  }
+
+  .footer-acc-col {
+    border-bottom: 1px solid rgba(196, 181, 253, 0.18);
+  }
+
+  .footer-acc-col .footer-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0;
+    padding-block: 1.15rem;
+    cursor: pointer;
+    user-select: none;
+    transition: color 0.25s ease;
+  }
+
+  .footer-acc-col .footer-heading:hover,
+  .footer-acc-col.open .footer-heading {
+    color: var(--white);
+  }
+
+  .footer-acc-col .footer-heading::after {
+    content: "+";
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    border: 1px solid rgba(196, 181, 253, 0.45);
+    color: var(--gold-light);
+    font-family: var(--font-sans);
+    font-size: 1.1rem;
+    font-weight: 400;
+    line-height: 1;
+    flex-shrink: 0;
+    transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+  }
+
+  .footer-acc-col.open .footer-heading::after {
+    content: "\2212";
+    background: var(--purple-btn);
+    border-color: var(--purple-btn);
+    color: var(--white);
+  }
+
+  .footer-acc-col .footer-links {
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.36s var(--ease), padding-bottom 0.3s var(--ease);
+    padding-bottom: 0;
+  }
+
+  .footer-acc-col.open .footer-links {
+    padding-bottom: 1.2rem;
+  }
+}
+
+/* ==========================================================================
+   Footer Social Media Icon Row
+   ========================================================================== */
+.footer-socials {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1.5rem;
+}
+
+.footer-social-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(196, 181, 253, 0.34);
+  color: rgba(255, 255, 255, 0.86);
+  transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s var(--ease);
+}
+
+.footer-social-btn svg {
+  width: 17px;
+  height: 17px;
+}
+
+.footer-social-btn:hover {
+  background: var(--purple-btn);
+  border-color: var(--purple-btn);
+  color: var(--white);
+  transform: translateY(-2px);
+}
