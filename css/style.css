@@ -4238,7 +4238,7 @@ h3,
 }
 
 .nl-badge {
-  display: none;
+  display: none !important;
   align-items: center;
   gap: 9px;
   white-space: nowrap;
