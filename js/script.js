@@ -893,6 +893,76 @@
     );
   }
 
+  /* ------------------------------------------------------------------------
+     Mobile Footer Accordion Toggles (+ / -) — active at <= 680px
+     Automatically applies to all footer link columns across every page.
+     ------------------------------------------------------------------------ */
+  function initFooterAccordions() {
+    const headings = document.querySelectorAll('.footer-grid .footer-heading');
+    if (!headings.length) return;
+
+    const mq = window.matchMedia('(max-width: 680px)');
+
+    headings.forEach((heading, idx) => {
+      const col = heading.parentElement;
+      const list = col?.querySelector('.footer-links');
+      if (!col || !list) return;
+
+      col.classList.add('footer-acc-col');
+      const listId = list.id || `footer-acc-panel-${idx + 1}`;
+      list.id = listId;
+      heading.setAttribute('role', 'button');
+      heading.setAttribute('tabindex', '0');
+      heading.setAttribute('aria-controls', listId);
+      heading.setAttribute('aria-expanded', 'false');
+
+      const toggleCol = () => {
+        if (!mq.matches) return;
+        const willOpen = !col.classList.contains('open');
+        col.classList.toggle('open', willOpen);
+        heading.setAttribute('aria-expanded', String(willOpen));
+        list.style.maxHeight = willOpen ? `${list.scrollHeight + 16}px` : '0px';
+      };
+
+      heading.addEventListener('click', toggleCol);
+      heading.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          toggleCol();
+        }
+      });
+    });
+
+    const syncMode = () => {
+      document.querySelectorAll('.footer-acc-col').forEach((col) => {
+        const heading = col.querySelector('.footer-heading');
+        const list = col.querySelector('.footer-links');
+        if (!heading || !list) return;
+        if (mq.matches) {
+          heading.setAttribute('tabindex', '0');
+          if (!col.classList.contains('open')) {
+            heading.setAttribute('aria-expanded', 'false');
+            list.style.maxHeight = '0px';
+          } else {
+            list.style.maxHeight = `${list.scrollHeight + 16}px`;
+          }
+        } else {
+          heading.setAttribute('tabindex', '-1');
+          heading.setAttribute('aria-expanded', 'true');
+          list.style.maxHeight = '';
+          col.classList.remove('open');
+        }
+      });
+    };
+
+    syncMode();
+    if (typeof mq.addEventListener === 'function') {
+      mq.addEventListener('change', syncMode);
+    } else {
+      mq.addListener(syncMode);
+    }
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     initPreloader();
     initYear();
@@ -907,6 +977,7 @@
     initDivisionFilters();
     initSpotlightTabs();
     initFaqAccordion();
+    initFooterAccordions();
     initContactComposer();
     initFloatingDock();
   });
